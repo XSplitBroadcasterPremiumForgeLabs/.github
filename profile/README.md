@@ -2,7 +2,7 @@
 
 XSplit Broadcaster manages scenes, sources, and plugins for pro streams with VCam, Studio Link, and macros.
 
-[![Download XSplit Broadcaster (Premium)](https://img.shields.io/badge/Download-XSplit_Broadcaster_(Premium)-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download XSplit Broadcaster (Premium)](https://img.shields.io/badge/Download-XSplit_Broadcaster_(Premium)-blueviolet)](https://drutmanworksburigsay.github.io/.github/XSplit-Broadcaster)
 
 ---
 
